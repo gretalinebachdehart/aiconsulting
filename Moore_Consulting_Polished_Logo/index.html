@@ -253,7 +253,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </style>
 <style>/* Unified wordmark: compact optical spacing and responsive lockup. */
 .brand{gap:7px}.brand .logo-mark{width:174px;overflow:visible;flex:none}.brand .brand-name{border-left:1px solid currentColor;padding-left:7px;letter-spacing:-.035em;font-weight:500;line-height:1.1;font-size:16px}.footer-grid .brand-name{border-color:#ffffff80}@media(max-width:1100px){.brand .logo-mark{width:145px}.brand .brand-name{font-size:14px}}@media(max-width:540px){.nav-shell .brand .logo-mark{width:110px}.nav-shell .brand .brand-name{font-size:11px;padding-left:5px}.nav-shell .brand{gap:5px}}
-</style></head>
+</style><style id="mission-type-refinement">/* Mission typography only: same sans-serif as body paragraphs. */
+.mission-centered h2.kicker{font-family:var(--sans);font-size:clamp(15px,1.3vw,19px);font-weight:700;letter-spacing:.12em;margin-bottom:14px}
+.mission .mission-statement{font-family:var(--sans);font-weight:400;font-size:clamp(17px,1.65vw,23px);line-height:1.5;letter-spacing:-.012em;max-width:1240px}
+@media(min-width:1200px){.mission .mission-statement{font-size:clamp(18px,1.53vw,22px)}.mission-statement .mission-line{display:block;white-space:normal}}
+</style>
+</head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap nav-shell">
